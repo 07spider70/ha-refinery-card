@@ -1,5 +1,6 @@
 {
   "name": "Refinery Card",
-  "homeassistant": "2025.12.3",
-  "hacs": "2.0.5"
+  "filename": "refinery-card.js",
+  "render_readme": true,
+  "content_type": "plugin"
 }
